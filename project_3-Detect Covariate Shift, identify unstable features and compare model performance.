@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyNDjBMgt1HGJ7gH5pMw6z+4",
+      "authorship_tag": "ABX9TyPLMZIvcShtgO8l7AAV4PY1",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -29,13 +29,39 @@
     {
       "cell_type": "markdown",
       "source": [
-        "**1. Project objectives**\n",
-        "1. Detect Covariate Shift.\n",
-        "2. Identify Unstable Features.\n",
-        "3. Retrain using only Stable Features and justify selection.\n",
-        "4. **Dataset:** Titanic (train.csv)\n",
-        "5. **Algorithm:** Logistic Regression\n",
-        "6. **Objective:** Detect Covariate Shift, identify unstable features and compare model performance."
+        "## Project 3: Feature Stability Under Distribution Shift\n",
+        "\n",
+        "**Dataset:** Titanic Survival Dataset  \n",
+        "**Algorithm:** Logistic Regression  \n",
+        "**Statistical Test:** Kolmogorov-Smirnov Test\n",
+        "\n",
+        "### Objective\n",
+        "The objective of this project was to detect covariate shift, identify unstable features, and retrain a machine learning model using stable features.\n",
+        "\n",
+        "### Methodology\n",
+        "The Titanic dataset was divided into historical and simulated future datasets. An artificial distribution shift was introduced by increasing Age by 10 years and multiplying Fare by 1.5 in the future dataset.\n",
+        "\n",
+        "The Kolmogorov-Smirnov test was used to compare feature distributions. Features with statistically significant distribution differences were classified as unstable.\n",
+        "\n",
+        "Two Logistic Regression models were trained:\n",
+        "1. A model using all selected features.\n",
+        "2. A model using only statistically stable features.\n",
+        "\n",
+        "### Results\n",
+        "The performance of both models was evaluated on the simulated future dataset.\n",
+        "\n",
+        "Accuracy using all features: [Insert result]\n",
+        "\n",
+        "Accuracy using stable features: [Insert result]\n",
+        "\n",
+        "Stable features: [Insert features]\n",
+        "\n",
+        "Unstable features: [Insert features]\n",
+        "\n",
+        "### Conclusion\n",
+        "This experiment demonstrated how changes in feature distributions can affect machine learning models. The Kolmogorov-Smirnov test helped identify distribution changes, while feature selection allowed us to evaluate the impact of unstable features on future predictions.\n",
+        "\n",
+        "The experiment used simulated distribution shift because the Titanic dataset does not contain actual historical and future timestamps."
       ],
       "metadata": {
         "id": "4DrzIs6lWDw_"
@@ -1073,41 +1099,7 @@
     },
     {
       "cell_type": "markdown",
-      "source": [
-        "# Project 3: Feature Stability Under Distribution Shift\n",
-        "\n",
-        "**Dataset:** Titanic Survival Dataset  \n",
-        "**Algorithm:** Logistic Regression  \n",
-        "**Statistical Test:** Kolmogorov-Smirnov Test\n",
-        "\n",
-        "### Objective\n",
-        "The objective of this project was to detect covariate shift, identify unstable features, and retrain a machine learning model using stable features.\n",
-        "\n",
-        "### Methodology\n",
-        "The Titanic dataset was divided into historical and simulated future datasets. An artificial distribution shift was introduced by increasing Age by 10 years and multiplying Fare by 1.5 in the future dataset.\n",
-        "\n",
-        "The Kolmogorov-Smirnov test was used to compare feature distributions. Features with statistically significant distribution differences were classified as unstable.\n",
-        "\n",
-        "Two Logistic Regression models were trained:\n",
-        "1. A model using all selected features.\n",
-        "2. A model using only statistically stable features.\n",
-        "\n",
-        "### Results\n",
-        "The performance of both models was evaluated on the simulated future dataset.\n",
-        "\n",
-        "Accuracy using all features: [Insert result]\n",
-        "\n",
-        "Accuracy using stable features: [Insert result]\n",
-        "\n",
-        "Stable features: [Insert features]\n",
-        "\n",
-        "Unstable features: [Insert features]\n",
-        "\n",
-        "### Conclusion\n",
-        "This experiment demonstrated how changes in feature distributions can affect machine learning models. The Kolmogorov-Smirnov test helped identify distribution changes, while feature selection allowed us to evaluate the impact of unstable features on future predictions.\n",
-        "\n",
-        "The experiment used simulated distribution shift because the Titanic dataset does not contain actual historical and future timestamps."
-      ],
+      "source": [],
       "metadata": {
         "id": "APG0fnT7fFaH"
       }
